@@ -1,2 +1,2 @@
 # FinTrack-73438-73952
-FinTrack application for budget analysis
+FinTrack is a web-based personal finance management system that enables users to track income and expenses, manage monthly budgets, and analyse their financial behaviour through interactive dashboards and reports.
